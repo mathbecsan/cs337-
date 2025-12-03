@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "builds": [{ "src": "package.json", "use": "@vercel/next" }],
+  "env": {
+    "VERCEL_AI_API_KEY": "@vercel_ai_api_key"
+  }
+}
